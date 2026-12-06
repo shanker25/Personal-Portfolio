@@ -2,6 +2,9 @@
 
 A modern, responsive, frontend-only developer portfolio built with React, Vite, Tailwind CSS, and Lucide React icons.
 
+<img width="1917" height="1151" alt="Screenshot 2026-12-06 184937" src="https://github.com/user-attachments/assets/e9884b19-e72e-4ecf-8368-b0d54d16c79e" />
+
+
 ## Tech Stack
 
 - **Framework:** React.js
